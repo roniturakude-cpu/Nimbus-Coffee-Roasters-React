@@ -1,0 +1,150 @@
+.footer {
+  background-color: var(--bg-footer);
+  color: #f5ede6;
+  padding: 56px 0 28px;
+  margin-top: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr;
+  gap: 36px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.wordmark {
+  color: var(--color-gold);
+  font-size: 1.75rem;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.tagline {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #d6c8bc;
+  font-size: 0.92rem;
+  max-width: 360px;
+}
+
+.col h3 {
+  color: var(--color-gold);
+  font-size: 1.05rem;
+  margin-bottom: 14px;
+}
+
+.col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.col a {
+  color: #e9ddd3;
+  font-size: 0.95rem;
+  transition: color var(--transition-fast);
+}
+
+.col a:hover {
+  color: var(--color-gold);
+}
+
+.col p {
+  color: #d6c8bc;
+  font-size: 0.92rem;
+  margin-bottom: 8px;
+}
+
+.socialIcons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.socialIcons a {
+  color: var(--color-gold);
+  font-weight: 500;
+}
+
+.socialIcons a:hover {
+  color: #ffffff;
+}
+
+.bottomBar {
+  padding-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.9rem;
+  color: #d6c8bc;
+}
+
+/* CSS-only tooltip easter egg preserved from Task 3 */
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.tooltipTrigger {
+  color: var(--color-gold);
+  font-weight: 500;
+  border-bottom: 1px dashed rgba(227, 176, 75, 0.5);
+  padding-bottom: 2px;
+}
+
+.tooltipText {
+  visibility: hidden;
+  opacity: 0;
+  background-color: var(--color-gold);
+  color: #2e1a12;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  position: absolute;
+  bottom: 135%;
+  right: 0;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+  transform: translateY(4px);
+}
+
+.tooltip:hover .tooltipText,
+.tooltip:focus .tooltipText,
+.tooltip:focus-within .tooltipText {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .bottomBar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .tooltipText {
+    right: 50%;
+    transform: translateX(50%) translateY(4px);
+  }
+
+  .tooltip:hover .tooltipText,
+  .tooltip:focus .tooltipText,
+  .tooltip:focus-within .tooltipText {
+    transform: translateX(50%) translateY(0);
+  }
+}

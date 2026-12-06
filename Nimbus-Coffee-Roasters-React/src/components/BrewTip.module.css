@@ -1,0 +1,38 @@
+.section {
+  background-color: var(--bg-page);
+}
+
+.card {
+  max-width: 760px;
+  margin: 0 auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 36px 28px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.heading {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  color: var(--color-primary);
+  margin-bottom: 14px;
+}
+
+.tipText {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  margin-bottom: 18px;
+}
+
+.fallbackNote {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}

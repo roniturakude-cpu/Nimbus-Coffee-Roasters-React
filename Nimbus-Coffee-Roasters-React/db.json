@@ -1,0 +1,176 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Espresso",
+      "category": "Espresso Bar",
+      "price": 120,
+      "featured": true,
+      "roast": "Medium-Dark",
+      "origin": "Chikmagalur, India",
+      "image": "/images/espresso.jpeg",
+      "description": "Rich and bold classic espresso extracted from single-origin Arabica beans with velvety crema."
+    },
+    {
+      "id": 2,
+      "name": "Cappuccino",
+      "category": "Espresso Bar",
+      "price": 150,
+      "featured": true,
+      "roast": "Medium",
+      "origin": "Coorg & Chikmagalur Blend",
+      "image": "/images/cappuccino.jpeg",
+      "description": "Smooth espresso with creamy steamed milk micro-foam and a warm cocoa finish."
+    },
+    {
+      "id": 3,
+      "name": "Latte",
+      "category": "Espresso Bar",
+      "price": 160,
+      "featured": true,
+      "roast": "Medium",
+      "origin": "Chikmagalur, India",
+      "image": "/images/latte.jpeg",
+      "description": "Creamy latte with velvety steamed milk and balanced double-shot espresso."
+    },
+    {
+      "id": 4,
+      "name": "Mocha",
+      "category": "Espresso Bar",
+      "price": 180,
+      "featured": true,
+      "roast": "Medium-Dark",
+      "origin": "Idukki & House Blend",
+      "image": "/images/mocha.jpeg",
+      "description": "Rich dark chocolate melted into bold espresso with steamed milk and cocoa dust."
+    },
+    {
+      "id": 5,
+      "name": "Americano",
+      "category": "Espresso Bar",
+      "price": 150,
+      "featured": false,
+      "roast": "Medium-Dark",
+      "origin": "Baba Budangiri, India",
+      "image": "/images/americano.jpeg",
+      "description": "Smooth and bold double espresso lengthened with hot filtered water for clean depth."
+    },
+    {
+      "id": 6,
+      "name": "Cold Brew",
+      "category": "Cold Coffee",
+      "price": 160,
+      "featured": true,
+      "roast": "Medium",
+      "origin": "Nilgiris Single Origin",
+      "image": "/images/cold-brew.jpeg",
+      "description": "Smooth cold brew coffee slow-steeped for 18 hours for natural sweetness and low acidity."
+    },
+    {
+      "id": 7,
+      "name": "Flat White",
+      "category": "Espresso Bar",
+      "price": 170,
+      "featured": false,
+      "roast": "Medium",
+      "origin": "Chikmagalur Estate",
+      "image": "/images/flat-white.jpg",
+      "description": "Double ristretto layered with glossy micro-textured milk for an intense, silky cup."
+    },
+    {
+      "id": 8,
+      "name": "Caramel Macchiato",
+      "category": "Signature Brews",
+      "price": 195,
+      "featured": true,
+      "roast": "Medium",
+      "origin": "House Espresso Blend",
+      "image": "/images/caramel-macchiato.jpg",
+      "description": "Steamed vanilla milk marked with bold espresso and house-made salted caramel drizzle."
+    },
+    {
+      "id": 9,
+      "name": "Pour-Over V60",
+      "category": "Signature Brews",
+      "price": 210,
+      "featured": false,
+      "roast": "Light-Medium",
+      "origin": "Araku Valley, India",
+      "image": "/images/pour-over.jpg",
+      "description": "Hand-poured filter coffee highlighting bright floral aromatics and crisp citrus notes."
+    },
+    {
+      "id": 10,
+      "name": "Iced Hazelnut Latte",
+      "category": "Cold Coffee",
+      "price": 190,
+      "featured": false,
+      "roast": "Medium",
+      "origin": "Coorg Arabica",
+      "image": "/images/iced-hazelnut-latte.jpg",
+      "description": "Chilled espresso shaken with roasted hazelnut syrup, cold milk, and crystal ice."
+    },
+    {
+      "id": 11,
+      "name": "Nitro Cold Brew",
+      "category": "Cold Coffee",
+      "price": 220,
+      "featured": false,
+      "roast": "Medium-Dark",
+      "origin": "Nilgiris & Coorg Blend",
+      "image": "/images/nitro-cold-brew.jpg",
+      "description": "Nitrogen-infused cold brew poured on tap with a cascading, creamy stout-like head."
+    },
+    {
+      "id": 12,
+      "name": "Chikmagalur Reserve Beans (250g)",
+      "category": "Coffee Beans",
+      "price": 450,
+      "featured": false,
+      "roast": "Medium-Dark",
+      "origin": "Chikmagalur, Karnataka",
+      "image": "/images/coffee-beans.jpg",
+      "description": "Whole-bean small-batch roast with tasting notes of dark cocoa, jaggery, and toasted almond."
+    }
+  ],
+  "orders": [
+    {
+      "customer": {
+        "name": "Ronit Urkude",
+        "email": "roniturakude@gmail.com",
+        "phone": "9356614538",
+        "address": "omkar nagar nagpur",
+        "pickupTime": "17:00"
+      },
+      "items": [
+        {
+          "id": 1,
+          "name": "Espresso",
+          "price": 120,
+          "quantity": 2,
+          "image": "/images/espresso.jpeg"
+        },
+        {
+          "id": 2,
+          "name": "Cappuccino",
+          "price": 150,
+          "quantity": 1,
+          "image": "/images/cappuccino.jpeg"
+        },
+        {
+          "id": 3,
+          "name": "Latte",
+          "price": 160,
+          "quantity": 1,
+          "image": "/images/latte.jpeg"
+        }
+      ],
+      "subtotal": 550,
+      "tax": 27.5,
+      "total": 577.5,
+      "status": "Confirmed",
+      "createdAt": "2026-12-06T15:56:02.507Z",
+      "id": 1
+    }
+  ]
+}

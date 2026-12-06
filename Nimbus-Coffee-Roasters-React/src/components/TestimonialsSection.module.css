@@ -1,0 +1,30 @@
+.section {
+  background-color: var(--bg-warm);
+}
+
+.card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  padding: 36px 28px;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.quote {
+  color: var(--text-secondary);
+  font-style: italic;
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+}
+
+.author {
+  color: var(--color-primary);
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+.role {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
